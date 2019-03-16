@@ -30,4 +30,4 @@ Here you can see the board which we will be working with. It has distinct column
 * Review: pr reviews should be automatically appear here. Please check and send a messages to the discord chat to soon make a review
 * Done: Done issues
 
-
+The search is very usefull and you can filter for your assignments if you forget something!
